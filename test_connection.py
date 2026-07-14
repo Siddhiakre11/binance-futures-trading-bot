@@ -1,12 +1,14 @@
 from Bot.client import get_client
 
+client = get_client()
+
 try:
-    client = get_client()
+    client.futures_account()
 
-    account_info = client.futures_account()
-
-    print("✅ Connected Successfully!")
-    print(account_info)
+    print("===================================")
+    print("✅ Binance Futures Testnet Connected")
+    print("Connection Successful")
+    print("===================================")
 
 except Exception as e:
     print("❌ Connection Failed")
